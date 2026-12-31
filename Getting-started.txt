@@ -1,3 +1,11 @@
+RIMCUB Stitch   /   Patch Studio   /   0.8.1 preview
+
+Save downloads/RIMCUB-Patch-Studio.html and open that file in a browser.
+Select the design type, enter text and choose different twill and thread
+colors. Open the downloaded trial ZIP. Read Start.txt before cutting.
+Use Open design with Design.json to edit or transfer the design. The
+desktop SKY2 project and Patch Studio JSON are separate formats.
+
 RIMCUB Stitch   /   Windows x64   /   0.8.0 beta
 --------------------------------------------------
 Create a jersey applique or fill design locally. You can export digital

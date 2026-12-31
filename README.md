@@ -1,8 +1,23 @@
-# RIMCUB Stitch
+# RIMCUB Stitch · Custom jersey patches
 
-Design a hockey wordmark, fit a baseball sleeve patch, or try a player name and number. The Windows desktop beta creates embroidery test files locally. Digital sample downloads are free. You can also request a quote for physical patches on their own or with a jersey.
+Create a team wordmark, player nameplate or jersey number in your browser. Preview the design on a jersey and download the trial stitch file and cut patterns for free.
 
-![Sleeve placement on a baseball jersey](images/baseball.png)
+**[Download Patch Studio for your browser](https://github.com/rimcub/rimcub-stitch/raw/refs/heads/main/downloads/RIMCUB-Patch-Studio.html)** · [Watch the 24-second walkthrough](https://github.com/rimcub/rimcub-stitch/raw/refs/heads/main/images/patch-studio.mp4) · [Windows x64](https://github.com/rimcub/rimcub-stitch/raw/refs/heads/main/downloads/RIMCUB-Stitch-Win64.zip) · [Verify downloads](SHA256SUMS.txt)
+
+[![RIMCUB Stitch walkthrough showing a navy and gold RAVENS wordmark](images/patch-studio.png)](https://github.com/rimcub/rimcub-stitch/raw/refs/heads/main/images/patch-studio.mp4)
+
+## Start in a browser
+
+1. Save **RIMCUB-Patch-Studio.html** and open it in a modern browser. It works offline.
+2. Select **Team name**, **Player name** or **Number**. Type up to 14 characters using A–Z, digits, spaces, hyphens and apostrophes, or enter 1–3 digits for a number. Leading zeros stay in place.
+3. Pick Block, College or Speed. Select different colors for the twill and thread. Check the measurements for your lettering. **On jersey** shows a placement example.
+4. Select **Download free trial files**. Extract the ZIP. Read Start.txt before sewing. The pack includes Trial.dst, CUT.svg, CUT_MM.dxf, Preview.svg and Design.json.
+
+Team names and numbers are separate pieces. Player names use a single fabric bar. Measure your hoop, inspect narrow gaps, check the thread colors and test on scrap. Pause at the first color change to place the pre-cut twill. These trial files still need a physical sew-out before production.
+
+**Want us to make it?** Save the design and [request a patch or jersey quote](mailto:support@rimcub.com?subject=RIMCUB%20Stitch%20patch%20quote). Attach Design.json, the quantity and your destination country. If you have access to RIMCUB's store preview, choose **Design a patch → Open design** and import Design.json. The offline edition does not upload files or take payment.
+
+## Windows desktop beta and sample gallery
 
 **[Windows x64 beta](https://github.com/rimcub/rimcub-stitch/raw/refs/heads/main/downloads/RIMCUB-Stitch-Win64.zip)** · [Verify the ZIP](WINDOWS.sha256) · [Offline gallery](https://github.com/rimcub/rimcub-stitch/raw/refs/heads/main/index.html)
 
