@@ -1,0 +1,38 @@
+name: Publish Patch Studio 0.8.1
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/patch-studio-081.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  publish:
+    if: github.repository == 'rimcub/rimcub-stitch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Verify the approved public files and publish the preview once
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: rimcub/rimcub-stitch
+          VERSION_COMMIT: 667cf02e96c4e841f7ef67905445d0cd8d550af4
+        run: |
+          set -euo pipefail
+          if gh release view v0.8.1 >/dev/null 2>&1; then exit 0; fi
+          for file in downloads/RIMCUB-Patch-Studio.html downloads/RIMCUB-Stitch-Win64.zip images/patch-studio.mp4 downloads/summit.zip downloads/falcons.zip downloads/carter.zip downloads/27.zip; do
+            gh api "repos/$GH_REPO/contents/$file?ref=$VERSION_COMMIT" -H "Accept: application/vnd.github.raw+json" > "$(basename "$file")"
+          done
+          cat > CHECKSUMS.txt <<'SUMS'
+          9d89f8fd0677671b93b16680ca59dde6eb9e59c6da56ca3944ec0920e01eebdc  RIMCUB-Patch-Studio.html
+          37cd2a46031c394a94e52600caf34b4e8da2487648bc7b8c3775ff410df810e7  RIMCUB-Stitch-Win64.zip
+          9a6cb7b20ddced83d9952ccc4cf59bd2c35ecd3f6d5bf6db56361035bd1b048a  patch-studio.mp4
+          0996430e4a85adcef7533cd959fb794086bdf6587da41cb6ddec92e860424b25  summit.zip
+          4f168ca36ba0c5895fa6414a0021abfa88d7f62d9152403218e17e78afa8bd48  falcons.zip
+          9701e02ee50f29d16b9f5aacd6195e111c626e3fe89d86064ceeca78a5732b90  carter.zip
+          001080597c9db250b0498fd455afd907e790637fc3350abe1cbd78002798a58f  27.zip
+          SUMS
+          sha256sum --check CHECKSUMS.txt
+          gh release create v0.8.1 --target "$VERSION_COMMIT" --prerelease --title "RIMCUB Stitch 0.8.1 | Patch Studio preview" --notes "Save RIMCUB-Patch-Studio.html and open it locally in a browser. Edit a team wordmark, player nameplate or jersey number. Free trial files include DST and cut patterns. Watch patch-studio.mp4 and read Start.txt. Test on scrap first. The Windows x64 beta is unchanged at 0.8.0 and unsigned." RIMCUB-Patch-Studio.html RIMCUB-Stitch-Win64.zip patch-studio.mp4 summit.zip falcons.zip carter.zip 27.zip CHECKSUMS.txt
