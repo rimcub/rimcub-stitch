@@ -13,6 +13,10 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 667cf02e96c4e841f7ef67905445d0cd8d550af4
+          persist-credentials: false
       - name: Verify the approved public files and publish the preview once
         shell: bash
         env:
@@ -22,9 +26,11 @@ jobs:
         run: |
           set -euo pipefail
           if gh release view v0.8.1 >/dev/null 2>&1; then exit 0; fi
+          mkdir release-assets
           for file in downloads/RIMCUB-Patch-Studio.html downloads/RIMCUB-Stitch-Win64.zip images/patch-studio.mp4 downloads/summit.zip downloads/falcons.zip downloads/carter.zip downloads/27.zip; do
-            gh api "repos/$GH_REPO/contents/$file?ref=$VERSION_COMMIT" -H "Accept: application/vnd.github.raw+json" > "$(basename "$file")"
+            cp "$file" release-assets/
           done
+          cd release-assets
           cat > CHECKSUMS.txt <<'SUMS'
           9d89f8fd0677671b93b16680ca59dde6eb9e59c6da56ca3944ec0920e01eebdc  RIMCUB-Patch-Studio.html
           37cd2a46031c394a94e52600caf34b4e8da2487648bc7b8c3775ff410df810e7  RIMCUB-Stitch-Win64.zip
