@@ -1,0 +1,64 @@
+RIMCUB Stitch   /   Windows x64   /   0.8.0 beta
+--------------------------------------------------
+Create a jersey applique or fill design locally. You can export digital
+test files for free. A physical patch, attachment and shipping cost extra.
+
+QUICK START
+1. Extract the whole ZIP to a writable folder. Open RimcubStitch.exe.
+   The beta is unsigned. Use a trusted copy and check its published hash.
+   RimcubBatch.exe is a separate command-line tool.
+2. Select Open file and choose a .sky2 project in Samples. Alternatively
+   open your own PNG, JPG, BMP or WebP. Use artwork you have rights to.
+   For a sleeve logo try Tools > Shoulder logo. Choose Applique or Fill.
+3. To start a name, number or wordmark, click Lettering, enter up to
+   24 characters, choose a font and select a style in the second list.
+   For wide text check every letter, its spacing, islands and counters.
+   To change the wording, make a new lettering design.
+4. Check the size. The mm / in switch affects design dimensions only.
+   Set the working field under Fabric & hoop in mm, plus a safe margin.
+   A zero hoop size means unknown. The templates are starting points.
+   Wide names or numbers may exceed your machine's usable area.
+5. Use Compare and review the stitches and cut lines. On small letters
+   Fill can be faster. Choose based on the look and a real sample.
+6. Use Save project to keep an editable .sky2. Export files makes a free
+   local test pack. Review check.html, Test-sew.txt, Threads.csv and
+   result.json. Use time.html for supported applique comparisons.
+7. Select Jersey preview and save the HTML. Open it in a browser.
+   Change sport, placement or jersey color. Save mockup exports a PNG.
+   Left and right follow the wearer. This preview never resizes the
+   stitch file. It is an illustration, not a cutting or fitting guide.
+
+PHYSICAL PATCHES
+The free gallery in RIMCUB-Patches.html works in a browser without the
+desktop app. Each sample ZIP has a START.txt guide with thread colors,
+a full DST named after the design, two alternative stages, a cut file,
+a printable pattern and an editable project. Read START.txt first.
+For a physical quote choose Patches only or With jerseys, the quantity,
+same artwork or unique names, and the desired finish. The email button
+opens your configured mail client. Review and send it yourself, including
+your delivery country. Attach your artwork separately if appropriate.
+For a team, specify each name, number, size and quantity. If you don't
+use a mail app, contact support@rimcub.com. No checkout or automatic
+upload occurs. The local Estimate tab uses your rates, not store prices.
+
+TEST BEFORE SEWING
+Use scrap of the intended fabric and stabilizer. Verify the actual size,
+needle and thread sequence, trims, placement stops and registration.
+Read the review sheet even if the stitch data passed verification.
+For applique, check CUT_MM.dxf or print PAPER_A4.pdf at 100% and
+verify its reference scale. PREVIEW.svg and PNGs are not cut patterns.
+In local exports, TEST.dst is the complete sequence. Confirm the machine stops for fabric
+placement, even if thread color stays the same. Place the pre-cut pieces
+and resume. If using separate stage files instead, check the same origin
+for every stage. Do not sew both alternatives. Follow the stage sheet
+for any second layer. Standalone patches need appropriate substrate,
+backing and finishing. Plan these separately. No physical test has been
+performed on these samples. Native editable EMB writing is unavailable.
+The optional handoff requires separate software. No Wilcom installation
+is required for the core workflow, project editing or DST export.
+
+BATCH
+Run RimcubBatch.exe --demo from this directory for the included Peak test.
+For a local queue, put inputs in inbox and run RimcubBatch.exe --run.
+Review the individual reports inside outbox. Back up original files.
+Keep private designs, proofs, names, pricing and orders off public repos.
